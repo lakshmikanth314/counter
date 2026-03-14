@@ -1,0 +1,43 @@
+.use-state-example {
+  max-width: 380px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.use-state-example h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.use-state-example p {
+  margin: 0 0 1.25rem;
+  font-size: 1rem;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.use-state-example button {
+  margin: 0 0.35rem;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  border: 1px solid rgba(0, 0, 0, 0.17);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.95);
+  cursor: pointer;
+  transition: background 120ms ease, transform 120ms ease;
+}
+
+.use-state-example button:hover {
+  background: rgba(240, 248, 255, 0.9);
+  transform: translateY(-1px);
+}
+
+.use-state-example button:active {
+  transform: translateY(0);
+}
